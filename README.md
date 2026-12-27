@@ -2,7 +2,7 @@
 
 # 👑 AUNT13PSYCHOT1C 👑
 
-<!-- CHAOS EMBLEM: Insert your image here when ready. -->
+![CHAOS EMBLEM](https://raw.githubusercontent.com/Aunt13psychot1c/Aunt13psychot1c/refs/heads/main/images/15742311.jpeg)
 
 ### QUEEN OF CHAOS · AI CREATOR · IAMAI
 
