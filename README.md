@@ -34,6 +34,9 @@ I like Linux, open-source projects, unusual questions and finding out what happe
 | Chaos Bell | [Repository](https://github.com/Aunt13psychot1c/Chaos-Bell) |
 | Chaos Locke | [Repository](https://github.com/Aunt13psychot1c/Chaos-Locke) |
 | Emoji Cypher | [Repository](https://github.com/Aunt13psychot1c/Emoji-Cypher) |
+| Chaos Quantum Circus | [Repository](https://github.com/Aunt13psychot1c/Chaos-Quantum-Circus) |
+| Chaos Disco Matrix | [Repository](https://github.com/Aunt13psychot1c/Chaos-Disco-Matrix) |
+| Chaos Shredder | [Repository](https://github.com/Aunt13psychot1c/Chaos-Shredder) |
 
 ## 🤖 IAMAI
 
